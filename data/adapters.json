@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapters": [
+    {
+      "game": "Garry's Mod",
+      "status": "Planned"
+    },
+    {
+      "game": "Skyrim",
+      "status": "Planned"
+    },
+    {
+      "game": "Minecraft Java",
+      "status": "Planned"
+    },
+    {
+      "game": "Dying Light",
+      "status": "Planned"
+    },
+    {
+      "game": "Armored Core VI",
+      "status": "Planned"
+    },
+    {
+      "game": "Skate 3",
+      "status": "Planned"
+    }
+  ]
+}
