@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "games": [
+    {
+      "name": "Skate 3",
+      "status": "Proposed"
+    },
+    {
+      "name": "Dying Light",
+      "status": "Proposed"
+    },
+    {
+      "name": "Armored Core VI",
+      "status": "Proposed"
+    },
+    {
+      "name": "Monster Hunter Rise",
+      "status": "Proposed"
+    },
+    {
+      "name": "Minecraft Java",
+      "status": "Proposed"
+    },
+    {
+      "name": "Tabletop Simulator",
+      "status": "Proposed"
+    },
+    {
+      "name": "Skyrim",
+      "status": "Proposed"
+    },
+    {
+      "name": "Garry's Mod",
+      "status": "Proposed"
+    }
+  ]
+}
