@@ -25,6 +25,11 @@
       "id": "gb-5",
       "name": "Reference laboratory",
       "status": "Planned"
+    },
+    {
+      "id": "gb-6",
+      "name": "Tactical skateboarding",
+      "status": "Planned"
     }
   ]
 }
