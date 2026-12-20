@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "id": "gb-1",
+      "name": "Skateboarding & parkour",
+      "status": "Planned"
+    },
+    {
+      "id": "gb-2",
+      "name": "Mech skateboarding",
+      "status": "Planned"
+    },
+    {
+      "id": "gb-3",
+      "name": "Monster entities",
+      "status": "Planned"
+    },
+    {
+      "id": "gb-4",
+      "name": "In-world tabletop",
+      "status": "Planned"
+    },
+    {
+      "id": "gb-5",
+      "name": "Reference laboratory",
+      "status": "Planned"
+    }
+  ]
+}
