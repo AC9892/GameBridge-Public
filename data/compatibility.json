@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0.0",
+  "pairings": [
+    {
+      "id": "gb-1",
+      "source": "Skate 3",
+      "target": "Dying Light",
+      "module": "Skateboarding & parkour",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Board movement",
+          "progress": 0
+        },
+        {
+          "name": "Tricks",
+          "progress": 0
+        },
+        {
+          "name": "Grinding",
+          "progress": 0
+        },
+        {
+          "name": "Animations",
+          "progress": 0
+        },
+        {
+          "name": "Parkour integration",
+          "progress": 0
+        },
+        {
+          "name": "Combat integration",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
+    },
+    {
+      "id": "gb-2",
+      "source": "Skate 3",
+      "target": "Armored Core VI",
+      "module": "Mech skateboarding",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Board physics",
+          "progress": 0
+        },
+        {
+          "name": "Boost integration",
+          "progress": 0
+        },
+        {
+          "name": "Tricks",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
+    },
+    {
+      "id": "gb-3",
+      "source": "Monster Hunter Rise",
+      "target": "Minecraft Java",
+      "module": "Monster entities",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Models",
+          "progress": 0
+        },
+        {
+          "name": "Animation",
+          "progress": 0
+        },
+        {
+          "name": "AI",
+          "progress": 0
+        },
+        {
+          "name": "Combat",
+          "progress": 0
+        },
+        {
+          "name": "Ecology",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
+    },
+    {
+      "id": "gb-4",
+      "source": "Tabletop Simulator",
+      "target": "Skyrim",
+      "module": "In-world tabletop",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Rendering",
+          "progress": 0
+        },
+        {
+          "name": "Input",
+          "progress": 0
+        },
+        {
+          "name": "Session integration",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
+    },
+    {
+      "id": "gb-5",
+      "source": "GameBridge mechanics",
+      "target": "Garry's Mod",
+      "module": "Reference laboratory",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Physics",
+          "progress": 0
+        },
+        {
+          "name": "Entities",
+          "progress": 0
+        },
+        {
+          "name": "Input",
+          "progress": 0
+        },
+        {
+          "name": "Module loading",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
+    }
+  ]
+}
