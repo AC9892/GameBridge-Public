@@ -149,6 +149,43 @@
         }
       ],
       "status": "Concept only"
+    },
+    {
+      "id": "gb-6",
+      "source": "Skate 3",
+      "target": "OPERATOR",
+      "module": "Tactical skateboarding",
+      "tier": 1,
+      "runtime": "Undetermined",
+      "sourceRequiredAtRuntime": "Undetermined",
+      "sourceRequiredForInstallation": "Undetermined",
+      "features": [
+        {
+          "name": "Board physics",
+          "progress": 0
+        },
+        {
+          "name": "Tricks",
+          "progress": 0
+        },
+        {
+          "name": "Grinding",
+          "progress": 0
+        },
+        {
+          "name": "Movement transitions",
+          "progress": 0
+        },
+        {
+          "name": "Weapon handling",
+          "progress": 0
+        },
+        {
+          "name": "Multiplayer synchronization",
+          "progress": 0
+        }
+      ],
+      "status": "Concept only"
     }
   ]
 }
